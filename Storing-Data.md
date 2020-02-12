@@ -15,7 +15,7 @@ This is also useful for the first time we ever deploy/run a new scraper.
 
 ## GitHub
 
-Sometimes it is useful to store data in a Github repo. This is mainly useful when we want to be able to view how some data has changed over time as a diff, but we can also write bots that open a pull request based on an event (as in the case of Ubuntu-AMI-Scraper). The conventions for this are:
+Sometimes it is useful to store data in a Github repo. This is mainly useful when we want to be able to view how some data has changed over time as a diff, but we can also write bots that open a pull request based on an event (as in the case of [Ubuntu-AMI-Scraper](https://github.com/DemocracyClub/Ubuntu-AMI-Scraper)). The conventions for this are:
 
 * [commitment](https://github.com/chris48s/commitment) provides some handy abstractions over the Github API.
 * We use the [polling-bot-4000](https://github.com/polling-bot-4000) Github account credentials.
