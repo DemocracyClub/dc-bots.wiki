@@ -11,6 +11,8 @@ Because bots are automatically updated from Github, we need to commit the settin
 
 * https://github.com/DemocracyClub/Ubuntu-AMI-Scraper/commits/master?&since=2018-12-13&until=2018-12-14
 
+This is also useful for the first time we ever deploy/run a new scraper.
+
 ## GitHub
 
 Sometimes it is useful to store data in a Github repo. This is mainly useful when we want to be able to view how some data has changed over time as a diff, but we can also write bots that open a pull request based on an event (as in the case of Ubuntu-AMI-Scraper). The conventions for this are:
